@@ -36,7 +36,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     { imageId: 'datum' },
     sdk.Mounts.of()
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: null,
         mountpoint: '/root',
         readonly: false,
